@@ -69,6 +69,25 @@ frontend/  React + Vite + Tailwind + Leaflet
 
 **Prerequisites:** Python 3.12+, Node 20+.
 
+**macOS / Linux:**
+
+```bash
+# 1. Backend (one-time setup)
+cd backend
+python3 -m venv .venv
+./.venv/bin/python -m pip install -r requirements.txt
+
+# 2. Frontend (one-time setup)
+cd ../frontend
+npm install
+
+# 3. Run both (from the repo root)
+cd ..
+./start.sh
+```
+
+**Windows (PowerShell):**
+
 ```powershell
 # 1. Backend (one-time setup)
 cd backend
@@ -80,6 +99,7 @@ cd ..\frontend
 npm install
 
 # 3. Run both (from the repo root)
+cd ..
 .\start.ps1
 ```
 
