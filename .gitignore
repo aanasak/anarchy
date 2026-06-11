@@ -1,0 +1,19 @@
+# Python
+backend/.venv/
+__pycache__/
+*.pyc
+
+# Cached OSM network (regenerated on first run)
+backend/cache/
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Local Claude Code permission state (machine-specific)
+.claude/settings.local.json
+
+# Editor / OS
+.DS_Store
+*.log

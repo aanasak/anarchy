@@ -1,0 +1,24 @@
+@import 'tailwindcss';
+@import 'leaflet/dist/leaflet.css';
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  background: #0a0a0f;
+  color: #e5e7eb;
+  font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+}
+
+.leaflet-container {
+  background: #0a0a0f;
+  font-family: inherit;
+}
+
+input[type='range'] {
+  accent-color: #34d399;
+}
